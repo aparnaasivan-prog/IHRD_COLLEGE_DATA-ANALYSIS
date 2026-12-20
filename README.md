@@ -1,4 +1,3 @@
-# IHRD_COLLEGE_DATA-ANALYSIS
 <img width="754" height="551" alt="ihrd brand logo" src="https://github.com/user-attachments/assets/ade3f37d-1f39-4499-9a1b-4bc25cdcea10" />
 
 # 🎓 IHRD College Data Analysis Using Python
